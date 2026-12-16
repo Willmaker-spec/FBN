@@ -381,6 +381,46 @@
   background: var(--color-paper);
 }
 
+.leadership-card-founder {
+  padding: 0;
+  overflow: hidden;
+}
+
+.leadership-portrait-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: var(--color-green-dark);
+}
+
+.leadership-founder-profile {
+  width: 100%;
+  padding: 21px 24px 25px;
+  border-top: 1px solid var(--color-border);
+}
+
+.leadership-founder-role {
+  margin: 0 0 7px;
+  color: #8d7950;
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.leadership-card-founder h3 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+}
+
+.leadership-card-founder .leadership-founder-details {
+  margin: 0;
+  color: #657065;
+  font-size: .84rem;
+  line-height: 1.65;
+}
+
 .leadership-mark {
   width: 42px;
   height: 42px;

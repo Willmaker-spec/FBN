@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom'
+import founderVideo from '../../assets/fbn-community-video-069.webm'
+import founderVideoPoster from '../../assets/posters/fbn-founder-video-poster.webp'
 import { EventSummary } from '../events/EventSummary.jsx'
 import { Callout } from '../ui/Callout.jsx'
 import { Container } from '../ui/Container.jsx'
@@ -26,7 +28,11 @@ const firstYearTargets = [
   { value: '3+', label: 'Communities to reach' },
 ]
 
-const leadershipRoles = ['Founder', 'Coordinators', 'Ministry leaders']
+const leadershipRoles = [
+  { role: 'Founder', name: 'Pst. Ukah Ndubuisi Odigomma' },
+  { role: 'Coordinators' },
+  { role: 'Ministry leaders' },
+]
 
 function HomePage() {
   return (
@@ -138,16 +144,48 @@ function HomePage() {
           <div className="leadership-heading">
             <p className="section-eyebrow">The people behind FBN</p>
             <h2>Our <em>leadership.</em></h2>
-            <p>Leadership profiles will be added as FBN confirms the names and details to share.</p>
+            <p>Meet FBN&apos;s founder and vision bearer. Coordinator and ministry leader profiles will be added as details are confirmed.</p>
           </div>
           <div className="leadership-grid">
-            {leadershipRoles.map((role) => (
-              <article className="leadership-card" key={role}>
-                <span className="leadership-mark" aria-hidden="true">{role.charAt(0)}</span>
-                <h3>{role}</h3>
-                <p>Profile details coming soon.</p>
-              </article>
-            ))}
+            {leadershipRoles.map((leader) => {
+              const isFounder = leader.role === 'Founder'
+
+              return (
+                <article
+                  className={`leadership-card${isFounder ? ' leadership-card-founder' : ''}`}
+                  key={leader.role}
+                >
+                  {isFounder ? (
+                    <>
+                      <video
+                        className="leadership-portrait-video"
+                        src={founderVideo}
+                        poster={founderVideoPoster}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        preload="metadata"
+                        aria-hidden="true"
+                      />
+                      <div className="leadership-founder-profile">
+                        <p className="leadership-founder-role">Founder &amp; Vision Bearer</p>
+                        <h3>{leader.name}</h3>
+                        <p className="leadership-founder-details">
+                          Christian Footballers International Network (CFIN), also known as Football Believers Network International.
+                        </p>
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <span className="leadership-mark" aria-hidden="true">{leader.role.charAt(0)}</span>
+                      <h3>{leader.role}</h3>
+                      <p>Profile details coming soon.</p>
+                    </>
+                  )}
+                </article>
+              )
+            })}
           </div>
         </Container>
       </section>
