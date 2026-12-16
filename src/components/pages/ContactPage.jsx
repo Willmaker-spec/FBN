@@ -7,7 +7,7 @@ import { PageIntro } from '../ui/PageIntro.jsx'
 import { findPhoto } from '../../data/media.js'
 import './ContactPage.css'
 
-const introPhoto = findPhoto('IMG-20261202-WA0040.jpg')
+const introPhoto = findPhoto('fbn-community-photo-105.webp')
 
 function ContactPage() {
   const [messageReady, setMessageReady] = useState(false)

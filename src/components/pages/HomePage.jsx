@@ -10,14 +10,23 @@ import { programmes } from '../../data/programmes.js'
 import { findPhoto, photos } from '../../data/media.js'
 import './HomePage.css'
 
-const heroPhoto = findPhoto('IMG-20261201-WA0046.jpg')
-const communityPhoto = findPhoto('IMG-20261201-WA0084.jpg')
+const heroPhoto = findPhoto('fbn-community-photo-013.webp')
+const communityPhoto = findPhoto('fbn-community-photo-032.webp')
 const programmePhotos = {
-  'IMG-20261201-WA0023.jpg': findPhoto('IMG-20261201-WA0023.jpg'),
-  'IMG-20261202-WA0038.jpg': findPhoto('IMG-20261202-WA0038.jpg'),
-  'IMG-20261201-WA0084.jpg': findPhoto('IMG-20261201-WA0084.jpg'),
+  'fbn-community-photo-002.webp': findPhoto('fbn-community-photo-002.webp'),
+  'fbn-community-photo-103.webp': findPhoto('fbn-community-photo-103.webp'),
+  'fbn-community-photo-032.webp': findPhoto('fbn-community-photo-032.webp'),
 }
-const eventPhoto = findPhoto('IMG-20261201-WA0031.jpg')
+const eventPhoto = findPhoto('fbn-community-photo-006.webp')
+
+const firstYearTargets = [
+  { value: '100+', label: 'Footballers to connect with' },
+  { value: '5+', label: 'Community outreach events' },
+  { value: '50+', label: 'Superstar Camp participants' },
+  { value: '3+', label: 'Communities to reach' },
+]
+
+const leadershipRoles = ['Founder', 'Coordinators', 'Ministry leaders']
 
 function HomePage() {
   return (
@@ -34,7 +43,7 @@ function HomePage() {
             Football is our platform. Faith is our foundation. We bring the two together to encourage a life of purpose, on and off the pitch.
           </p>
           <div className="hero-actions">
-            <Button to="/about" variant="gold">Discover FBN</Button>
+            <Button to="/contact" variant="gold">Join Our Community</Button>
             <Link to="/programmes" className="hero-text-link">Explore our programmes <Icon name="arrow" size={16} /></Link>
           </div>
           <p className="hero-motto">Bringing God&apos;s Spiritual Orderliness in the Beautiful Game.</p>
@@ -54,6 +63,24 @@ function HomePage() {
             <img src={communityPhoto?.src} alt="Young footballers gathered together at their local pitch" loading="lazy" />
             <figcaption><Icon name="ball" size={15} /> People first. Football always.</figcaption>
           </figure>
+        </Container>
+      </section>
+
+      <section className="impact-section">
+        <Container>
+          <div className="impact-heading">
+            <p className="section-eyebrow">Our first-year goals</p>
+            <h2>Small steps.<br /><em>Lasting impact.</em></h2>
+            <p>These are targets for the year ahead, not claims about work already completed.</p>
+          </div>
+          <div className="impact-grid">
+            {firstYearTargets.map((target) => (
+              <article className="impact-item" key={target.label}>
+                <strong>{target.value}</strong>
+                <span>{target.label}</span>
+              </article>
+            ))}
+          </div>
         </Container>
       </section>
 
@@ -79,18 +106,49 @@ function HomePage() {
         </Container>
       </section>
 
+      <section className="testimonials-section">
+        <Container className="testimonials-layout">
+          <div>
+            <p className="section-eyebrow">Community voices</p>
+            <h2>Faith and football,<br /><em>in their own words.</em></h2>
+          </div>
+          <div className="testimonials-copy">
+            <p>Participant video stories will be featured here once the testimonial clips have been confirmed. Browse the full photo and video collection in the meantime.</p>
+            <Link to="/gallery" className="simple-link">Explore the media collection <Icon name="arrow" size={16} /></Link>
+          </div>
+        </Container>
+      </section>
+
       <section className="home-event">
         <div className="home-event-background" aria-hidden="true">
           <img src={eventPhoto?.src} alt="" loading="lazy" />
         </div>
         <Container className="home-event-layout">
           <div className="home-event-copy">
-            <p className="section-eyebrow">Join the next gathering</p>
+            <p className="section-eyebrow">A gathering for footballers</p>
             <h2>Faith is better<br /><em>when shared.</em></h2>
-            <p>FBN is gathering for a one-day crusade for footballers in Owerri. See the date, venue and contact details.</p>
-            <Button to="/events" variant="outline-light">See event details</Button>
+            <p>Explore details from FBN&apos;s one-day crusade for footballers in Owerri, and contact us to hear about future gatherings.</p>
+            <Button to="/contact" variant="outline-light">Ask about future events</Button>
           </div>
           <EventSummary />
+        </Container>
+      </section>
+      <section className="leadership-section">
+        <Container>
+          <div className="leadership-heading">
+            <p className="section-eyebrow">The people behind FBN</p>
+            <h2>Our <em>leadership.</em></h2>
+            <p>Leadership profiles will be added as FBN confirms the names and details to share.</p>
+          </div>
+          <div className="leadership-grid">
+            {leadershipRoles.map((role) => (
+              <article className="leadership-card" key={role}>
+                <span className="leadership-mark" aria-hidden="true">{role.charAt(0)}</span>
+                <h3>{role}</h3>
+                <p>Profile details coming soon.</p>
+              </article>
+            ))}
+          </div>
         </Container>
       </section>
 
@@ -98,13 +156,13 @@ function HomePage() {
         <Container>
           <div className="home-gallery-heading">
             <SectionHeading
-              eyebrow="From the FBN photo collection"
+              eyebrow="From the FBN media collection"
               title={<>The game, through<br /><em>our own eyes.</em></>}
             />
             <Link className="simple-link" to="/gallery">Explore the gallery <Icon name="arrow" size={16} /></Link>
           </div>
           <div className="home-gallery-preview">
-            {[heroPhoto, communityPhoto, findPhoto('IMG-20261201-WA0025.jpg') ?? photos[12]].filter(Boolean).map((photo, index) => (
+            {[heroPhoto, communityPhoto, findPhoto('fbn-community-photo-003.webp') ?? photos[12]].filter(Boolean).map((photo, index) => (
               <Link className={`preview-photo preview-photo-${index + 1}`} to="/gallery" key={photo.id}>
                 <img src={photo.src} alt={photo.alt} loading="lazy" />
               </Link>

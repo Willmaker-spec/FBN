@@ -5,8 +5,8 @@ import { PageIntro } from '../ui/PageIntro.jsx'
 import { findPhoto } from '../../data/media.js'
 import './SuperstarCampPage.css'
 
-const campPhoto = findPhoto('IMG-20261201-WA0045.jpg')
-const introPhoto = findPhoto('IMG-20261201-WA0084.jpg')
+const campPhoto = findPhoto('fbn-community-photo-012.webp')
+const introPhoto = findPhoto('fbn-community-photo-032.webp')
 
 function SuperstarCampPage() {
   return (

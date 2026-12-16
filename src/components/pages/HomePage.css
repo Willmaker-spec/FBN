@@ -179,6 +179,82 @@
   margin-top: 22px;
 }
 
+.impact-section {
+  padding: 78px 0 84px;
+  color: #fff;
+  background: var(--color-green-dark);
+}
+
+.impact-heading {
+  max-width: 580px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.impact-heading .section-eyebrow {
+  color: #d3bd8e;
+}
+
+.impact-heading h2,
+.leadership-heading h2,
+.testimonials-layout h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.4rem, 4vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -.05em;
+  line-height: 1.05;
+}
+
+.impact-heading h2 em,
+.leadership-heading h2 em,
+.testimonials-layout h2 em {
+  color: #d3bd8e;
+  font-style: normal;
+}
+
+.impact-heading > p:last-child {
+  margin: 15px 0 0;
+  color: #c3d0c4;
+  font-size: .9rem;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgb(255 255 255 / 22%);
+  border-bottom: 1px solid rgb(255 255 255 / 22%);
+}
+
+.impact-item {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 7px;
+  min-height: 130px;
+  padding: 20px 14px;
+  text-align: center;
+}
+
+.impact-item + .impact-item {
+  border-left: 1px solid rgb(255 255 255 / 22%);
+}
+
+.impact-item strong {
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  font-size: clamp(2.15rem, 4vw, 3.25rem);
+  letter-spacing: -.055em;
+  line-height: 1;
+}
+
+.impact-item span {
+  max-width: 180px;
+  color: #e0e6df;
+  font-size: .82rem;
+  line-height: 1.5;
+}
+
 .welcome-image {
   position: relative;
   min-height: 390px;
@@ -236,6 +312,100 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
+}
+
+.testimonials-section {
+  padding: 72px 0;
+  background: var(--color-paper);
+}
+
+.testimonials-layout {
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  align-items: end;
+  gap: 10%;
+}
+
+.testimonials-layout h2 {
+  color: var(--color-green-dark);
+}
+
+.testimonials-layout h2 em {
+  color: #8d7950;
+}
+
+.testimonials-copy > p {
+  margin: 0 0 18px;
+  color: #657065;
+  font-size: .96rem;
+  line-height: 1.8;
+}
+
+.leadership-section {
+  padding: 82px 0 90px;
+  background: #f0efe9;
+}
+
+.leadership-heading {
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.leadership-heading h2 {
+  color: var(--color-green-dark);
+}
+
+.leadership-heading h2 em {
+  color: #8d7950;
+}
+
+.leadership-heading > p:last-child {
+  margin: 13px 0 0;
+  color: #657065;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.leadership-card {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  background: var(--color-paper);
+}
+
+.leadership-mark {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin-bottom: auto;
+  color: var(--color-green-dark);
+  border: 1px solid #d8c99e;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.leadership-card h3 {
+  margin: 20px 0 3px;
+  color: var(--color-green-dark);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.leadership-card p {
+  margin: 0;
+  color: #72796f;
+  font-size: .84rem;
 }
 
 .home-event {
@@ -355,9 +525,26 @@
   }
 
   .welcome-layout,
-  .home-event-layout {
+  .home-event-layout,
+  .testimonials-layout {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  .impact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .impact-item:nth-child(3) {
+    border-left: 0;
+  }
+
+  .impact-item:nth-child(n + 3) {
+    border-top: 1px solid rgb(255 255 255 / 22%);
+  }
+
+  .leadership-grid {
+    grid-template-columns: 1fr 1fr;
   }
 
   .welcome-image,
@@ -428,6 +615,15 @@
     padding: 65px 0;
   }
 
+  .impact-section,
+  .leadership-section {
+    padding: 62px 0;
+  }
+
+  .testimonials-section {
+    padding: 58px 0;
+  }
+
   .programmes-heading,
   .home-gallery-heading {
     align-items: flex-start;
@@ -435,6 +631,10 @@
   }
 
   .programmes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leadership-grid {
     grid-template-columns: 1fr;
   }
 

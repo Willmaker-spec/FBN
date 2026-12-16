@@ -35,7 +35,11 @@ export function SiteHeader() {
               end={item.path === '/'}
               key={item.path}
               to={item.path}
-              className={({ isActive }) => `site-nav-link${isActive ? ' is-active' : ''}`}
+              className={({ isActive }) => [
+                'site-nav-link',
+                item.path === '/contact' && 'site-nav-contact',
+                isActive && 'is-active',
+              ].filter(Boolean).join(' ')}
               onClick={() => setMenuOpen(false)}
             >
               {item.label}

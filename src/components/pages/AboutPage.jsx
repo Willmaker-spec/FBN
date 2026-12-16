@@ -5,8 +5,8 @@ import { SectionHeading } from '../ui/SectionHeading.jsx'
 import { findPhoto } from '../../data/media.js'
 import './AboutPage.css'
 
-const storyPhoto = findPhoto('IMG-20261201-WA0045.jpg')
-const introPhoto = findPhoto('IMG-20261201-WA0025.jpg')
+const storyPhoto = findPhoto('fbn-community-photo-012.webp')
+const introPhoto = findPhoto('fbn-community-photo-003.webp')
 
 function AboutPage() {
   return (

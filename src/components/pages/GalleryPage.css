@@ -30,6 +30,31 @@
   font-weight: 400;
 }
 
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.gallery-filters button {
+  min-height: 36px;
+  padding: 0 13px;
+  color: #59665a;
+  border: 1px solid var(--color-border);
+  background: transparent;
+  font: inherit;
+  font-size: .78rem;
+  cursor: pointer;
+}
+
+.gallery-filters button:hover,
+.gallery-filters .gallery-filter-active {
+  color: #fff;
+  border-color: var(--color-green);
+  background: var(--color-green);
+}
+
 .gallery-search {
   width: min(320px, 100%);
   min-height: 46px;
@@ -83,6 +108,91 @@
   background: #e9e7df;
   cursor: zoom-in;
   overflow: hidden;
+}
+
+.video-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #fff;
+  background: var(--color-green-dark);
+}
+
+.video-card-preview {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  color: #fff;
+  border: 0;
+  background:
+    radial-gradient(ellipse at 50% 25%, rgb(214 182 111 / 20%), transparent 58%),
+    linear-gradient(135deg, #123b2c, #081c14);
+  cursor: pointer;
+}
+
+.video-card-emblem {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  color: rgb(255 255 255 / 28%);
+}
+
+.video-card-play {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  padding-left: 3px;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 10%);
+  transition: color .18s ease, background .18s ease, transform .18s ease;
+}
+
+.video-card-preview:hover .video-card-play,
+.video-card-preview:focus-visible .video-card-play {
+  color: var(--color-green-dark);
+  background: var(--color-gold);
+  transform: scale(1.05);
+}
+
+.video-card-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  color: #d3ddd4;
+  font-size: .68rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.video-card video {
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  object-fit: contain;
+  background: #081c14;
+}
+
+.video-card p {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 9px 11px;
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+.video-card p span {
+  color: #c3d0c4;
+  font-size: .65rem;
+  font-weight: 400;
+  overflow-wrap: anywhere;
 }
 
 .photo-card-featured {

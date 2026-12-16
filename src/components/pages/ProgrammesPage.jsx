@@ -7,7 +7,7 @@ import { ProgramCard } from '../ui/ProgramCard.jsx'
 import { findPhoto } from '../../data/media.js'
 import './ProgrammesPage.css'
 
-const introPhoto = findPhoto('IMG-20261202-WA0038.jpg')
+const introPhoto = findPhoto('fbn-community-photo-103.webp')
 
 function ProgrammesPage() {
   return (

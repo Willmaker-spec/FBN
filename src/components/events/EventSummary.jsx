@@ -12,12 +12,12 @@ export function EventSummary() {
         <span>2026</span>
       </div>
       <div className="event-summary-copy">
-        <p className="event-summary-kicker">Upcoming gathering</p>
+        <p className="event-summary-kicker">Featured gathering</p>
         <h3>{featuredEvent.title}</h3>
         <p>{featuredEvent.venue} <span>·</span> {featuredEvent.time}</p>
       </div>
-      <Link to="/events" className="event-summary-link" aria-label="View event details">
-        <Icon name="arrow" />
+      <Link to="/events" className="event-summary-link">
+        Event details <Icon name="arrow" size={15} />
       </Link>
     </article>
   )

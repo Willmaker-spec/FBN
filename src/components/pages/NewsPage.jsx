@@ -7,8 +7,8 @@ import { Icon } from '../ui/Icon.jsx'
 import { PageIntro } from '../ui/PageIntro.jsx'
 import './NewsPage.css'
 
-const updatePhoto = findPhoto('IMG-20261202-WA0040.jpg')
-const introPhoto = findPhoto('IMG-20261201-WA0096.jpg')
+const updatePhoto = findPhoto('fbn-community-photo-105.webp')
+const introPhoto = findPhoto('fbn-community-photo-037.webp')
 
 function NewsPage() {
   return (
@@ -27,9 +27,9 @@ function NewsPage() {
               <span>FBN community</span>
             </div>
             <div className="news-feature-copy">
-              <p className="news-date">Event announcement <span>·</span> December 2026</p>
-              <h2>{featuredEvent.title} announced for Owerri</h2>
-              <p>Football Believers Network International will hold a one-day crusade for footballers on {featuredEvent.date} at {featuredEvent.venue}. The gathering is scheduled for {featuredEvent.time}.</p>
+              <p className="news-date">Event details <span>·</span> December 2026</p>
+              <h2>{featuredEvent.title} in Owerri</h2>
+              <p>The one-day crusade for footballers was scheduled for {featuredEvent.date} at {featuredEvent.venue}, from {featuredEvent.time}.</p>
               <Link to="/events" className="simple-link">View event information <Icon name="arrow" size={16} /></Link>
             </div>
           </article>

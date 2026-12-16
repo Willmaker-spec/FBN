@@ -1,4 +1,10 @@
-const photoFiles = import.meta.glob('../assets/*.{jpg,jpeg}', {
+const photoFiles = import.meta.glob('../assets/*.webp', {
+  eager: true,
+  import: 'default',
+  query: '?url',
+})
+
+const videoFiles = import.meta.glob('../assets/*.{mp4,webm,mov,m4v,avi,mkv}', {
   eager: true,
   import: 'default',
   query: '?url',
@@ -8,27 +14,24 @@ const sortByFileName = ([first], [second]) =>
   first.localeCompare(second, undefined, { numeric: true, sensitivity: 'base' })
 
 const allPhotoEntries = Object.entries(photoFiles).sort(sortByFileName)
-const priorityFiles = new Set([
-  'IMG-20261201-WA0194.jpg',
-  'IMG-20261202-WA0040.jpg',
-  'IMG-20261201-WA0045.jpg',
-  'IMG-20261201-WA0046.jpg',
-])
-const selectedEntries = [
-  ...allPhotoEntries.filter(([path]) => priorityFiles.has(path.split('/').pop())),
-  ...allPhotoEntries
-    .filter(([path]) => !priorityFiles.has(path.split('/').pop()))
-    .slice(0, 100 - priorityFiles.size),
-].sort(sortByFileName)
 
-export const photos = selectedEntries
+export const photos = allPhotoEntries.map(([path, src], index) => ({
+  id: `photo-${index + 1}`,
+  type: 'photo',
+  src,
+  fileName: path.split('/').pop(),
+  label: `FBN photo ${String(index + 1).padStart(3, '0')}`,
+  alt: `Photograph ${index + 1} from the FBN media collection`,
+}))
+
+export const videos = Object.entries(videoFiles)
   .sort(sortByFileName)
   .map(([path, src], index) => ({
-    id: `photo-${index + 1}`,
+    id: `video-${index + 1}`,
+    type: 'video',
     src,
     fileName: path.split('/').pop(),
-    label: `FBN photo ${String(index + 1).padStart(2, '0')}`,
-    alt: `Photograph ${index + 1} from the FBN media collection`,
+    label: `FBN video ${String(index + 1).padStart(3, '0')}`,
   }))
 
 export function findPhoto(fileName) {
