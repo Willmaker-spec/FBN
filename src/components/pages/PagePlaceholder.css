@@ -1,0 +1,14 @@
+.page-placeholder {
+  min-height: 52vh;
+  display: grid;
+  align-content: center;
+  padding-block: 72px;
+}
+
+.page-placeholder > p {
+  max-width: 520px;
+  margin: 20px 0 0;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}

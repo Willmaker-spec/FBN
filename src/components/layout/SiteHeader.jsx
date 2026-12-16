@@ -1,0 +1,48 @@
+import { useState } from 'react'
+import { NavLink } from 'react-router-dom'
+import { navigation } from '../../data/navigation.js'
+import { Container } from '../ui/Container.jsx'
+import { Icon } from '../ui/Icon.jsx'
+import { Brand } from './Brand.jsx'
+import './SiteHeader.css'
+
+export function SiteHeader() {
+  const [menuOpen, setMenuOpen] = useState(false)
+
+  return (
+    <header className="site-header">
+      <Container className="site-header-inner">
+        <NavLink className="brand-link" to="/" aria-label="FBN home" onClick={() => setMenuOpen(false)}>
+          <Brand />
+        </NavLink>
+        <button
+          className="menu-toggle"
+          type="button"
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          <Icon name={menuOpen ? 'close' : 'menu'} size={21} />
+        </button>
+        <nav
+          className={`site-nav${menuOpen ? ' site-nav-open' : ''}`}
+          id="primary-navigation"
+          aria-label="Main navigation"
+        >
+          {navigation.map((item) => (
+            <NavLink
+              end={item.path === '/'}
+              key={item.path}
+              to={item.path}
+              className={({ isActive }) => `site-nav-link${isActive ? ' is-active' : ''}`}
+              onClick={() => setMenuOpen(false)}
+            >
+              {item.label}
+            </NavLink>
+          ))}
+        </nav>
+      </Container>
+    </header>
+  )
+}

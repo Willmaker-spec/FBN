@@ -1,0 +1,124 @@
+.about-story {
+  padding: 92px 0;
+  background: var(--color-paper);
+}
+
+.about-story-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 9%;
+}
+
+.about-story-copy > p:not(.section-eyebrow) {
+  color: #657065;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.about-story-copy .section-heading {
+  margin-bottom: 20px;
+}
+
+.about-story-copy .section-heading h2 {
+  font-size: clamp(2.15rem, 3.8vw, 3.2rem);
+}
+
+.about-story-copy strong {
+  color: var(--color-green);
+}
+
+.about-story-image {
+  position: relative;
+  height: 420px;
+  margin: 0;
+  background: #e7e5dc;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-story-image figcaption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  padding: 12px;
+  color: #fff;
+  background: rgb(11 43 32 / 78%);
+  font-size: .72rem;
+}
+
+.values-section {
+  padding: 62px 0 70px;
+  color: #fff;
+  background: var(--color-green);
+}
+
+.values-section .section-eyebrow {
+  color: #d3bd8e;
+}
+
+.values-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgb(255 255 255 / 24%);
+}
+
+.value-item {
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-right: 1px solid rgb(255 255 255 / 20%);
+}
+
+.value-item:first-child {
+  padding-left: 0;
+}
+
+.value-item:last-child {
+  border: 0;
+}
+
+.value-item span {
+  color: var(--color-gold);
+  font-size: .67rem;
+}
+
+.value-item strong {
+  font-family: var(--font-heading);
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
+  font-weight: 650;
+}
+
+@media (max-width: 700px) {
+  .about-story {
+    padding: 65px 0;
+  }
+
+  .about-story-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-story-image {
+    height: 320px;
+  }
+
+  .values-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .value-item:nth-child(2) {
+    border-right: 0;
+  }
+
+  .value-item:nth-child(3) {
+    padding-left: 0;
+  }
+}
