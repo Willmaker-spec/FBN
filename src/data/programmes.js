@@ -16,7 +16,7 @@ export const programmes = [
   {
     number: '03',
     title: 'Superstar Camp',
-    description: 'An FBN camp initiative centred on young people, football and positive values.',
+    description: 'An FBNI camp initiative centred on young people, football and positive values.',
     path: '/superstar-camp',
     imageName: 'fbn-community-photo-032.webp',
   },

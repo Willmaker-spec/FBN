@@ -20,8 +20,8 @@ export const photos = allPhotoEntries.map(([path, src], index) => ({
   type: 'photo',
   src,
   fileName: path.split('/').pop(),
-  label: `FBN photo ${String(index + 1).padStart(3, '0')}`,
-  alt: `Photograph ${index + 1} from the FBN media collection`,
+  label: `FBNI photo ${String(index + 1).padStart(3, '0')}`,
+  alt: `Photograph ${index + 1} from the FBNI media collection`,
 }))
 
 export const videos = Object.entries(videoFiles)
@@ -31,7 +31,7 @@ export const videos = Object.entries(videoFiles)
     type: 'video',
     src,
     fileName: path.split('/').pop(),
-    label: `FBN video ${String(index + 1).padStart(3, '0')}`,
+    label: `FBNI video ${String(index + 1).padStart(3, '0')}`,
   }))
 
 export function findPhoto(fileName) {

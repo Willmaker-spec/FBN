@@ -12,9 +12,9 @@ function SuperstarCampPage() {
   return (
     <>
       <PageIntro
-        eyebrow="An FBN programme"
+        eyebrow="An FBNI programme"
         title={<>The game is just<br />the beginning.</>}
-        copy="Superstar Camp is an FBN initiative centred on young people and football. Get in touch for details about upcoming activities."
+        copy="Superstar Camp is an FBNI initiative centred on young people and football. Get in touch for details about upcoming activities."
         image={introPhoto?.src}
       />
       <section className="camp-feature">
@@ -25,7 +25,7 @@ function SuperstarCampPage() {
           <div className="camp-copy">
             <p className="section-eyebrow">Superstar Camp</p>
             <h2>Room to play.<br /><em>Room to grow.</em></h2>
-            <p>Superstar Camp brings young people and football together. Dates, venue and registration information will be shared when confirmed by FBN.</p>
+            <p>Superstar Camp brings young people and football together. Dates, venue and registration information will be shared when confirmed by FBNI.</p>
             <Link className="camp-contact-link" to="/contact">Ask about Superstar Camp <span aria-hidden="true">→</span></Link>
           </div>
         </Container>
@@ -38,7 +38,7 @@ function SuperstarCampPage() {
               <div key={item}><span>0{index + 1}</span><strong>{item}</strong></div>
             ))}
           </div>
-          <p className="camp-note">Camp details are not yet published. Please contact FBN for the latest information.</p>
+          <p className="camp-note">Camp details are not yet published. Please contact FBNI for the latest information.</p>
         </Container>
       </section>
       <Callout />

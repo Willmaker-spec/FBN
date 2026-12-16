@@ -9,7 +9,7 @@ export function Callout() {
       <Container className="callout-inner">
         <div>
           <p className="callout-eyebrow">Faith on the field. Purpose beyond it.</p>
-          <h2>There&apos;s a place for you in the FBN community.</h2>
+          <h2>There&apos;s a place for you in the FBNI community.</h2>
         </div>
         <Link className="callout-link" to="/contact">
           Get in touch <Icon name="arrow" />

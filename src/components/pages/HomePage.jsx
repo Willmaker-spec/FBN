@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import founderVideo from '../../assets/fbn-community-video-069.webm'
+import founderVideo from '../../assets/portraits/fbn-founder-portrait.webm'
 import founderVideoPoster from '../../assets/posters/fbn-founder-video-poster.webp'
 import { EventSummary } from '../events/EventSummary.jsx'
 import { Callout } from '../ui/Callout.jsx'
@@ -54,7 +54,7 @@ function HomePage() {
           </div>
           <p className="hero-motto">Bringing God&apos;s Spiritual Orderliness in the Beautiful Game.</p>
         </Container>
-        <span className="hero-index">FBN&nbsp; · &nbsp;01</span>
+        <span className="hero-index">FBNI&nbsp; · &nbsp;01</span>
       </section>
 
       <section className="welcome-section">
@@ -62,8 +62,8 @@ function HomePage() {
           <div className="welcome-copy">
             <p className="section-eyebrow">A ministry with a clear purpose</p>
             <h2>Where faith finds<br /><em>its place on the field.</em></h2>
-            <p>Football Believers Network International brings Christian faith and football together. We believe the beautiful game can be a place for connection, character and purpose.</p>
-            <Link to="/about" className="simple-link">Meet FBN <Icon name="arrow" size={16} /></Link>
+            <p>At Christian Footballers INT&apos;L Network is Incorporated (FBNI), Christian faith and football come together. We believe the beautiful game can be a place for connection, character and purpose.</p>
+            <Link to="/about" className="simple-link">Meet FBNI <Icon name="arrow" size={16} /></Link>
           </div>
           <figure className="welcome-image">
             <img src={communityPhoto?.src} alt="Young footballers gathered together at their local pitch" loading="lazy" />
@@ -94,7 +94,7 @@ function HomePage() {
         <Container>
           <div className="programmes-heading">
             <SectionHeading
-              eyebrow="The FBN community"
+              eyebrow="The FBNI community"
               title={<>A place to grow,<br /><em>on and off the pitch.</em></>}
               copy="Faith and football are at the heart of what brings us together."
             />
@@ -133,7 +133,7 @@ function HomePage() {
           <div className="home-event-copy">
             <p className="section-eyebrow">A gathering for footballers</p>
             <h2>Faith is better<br /><em>when shared.</em></h2>
-            <p>Explore details from FBN&apos;s one-day crusade for footballers in Owerri, and contact us to hear about future gatherings.</p>
+            <p>Explore details from FBNI&apos;s one-day crusade for footballers in Owerri, and contact us to hear about future gatherings.</p>
             <Button to="/contact" variant="outline-light">Ask about future events</Button>
           </div>
           <EventSummary />
@@ -142,9 +142,9 @@ function HomePage() {
       <section className="leadership-section">
         <Container>
           <div className="leadership-heading">
-            <p className="section-eyebrow">The people behind FBN</p>
+            <p className="section-eyebrow">The people behind FBNI</p>
             <h2>Our <em>leadership.</em></h2>
-            <p>Meet FBN&apos;s founder and vision bearer. Coordinator and ministry leader profiles will be added as details are confirmed.</p>
+            <p>Meet FBNI&apos;s founder and vision bearer. Coordinator and ministry leader profiles will be added as details are confirmed.</p>
           </div>
           <div className="leadership-grid">
             {leadershipRoles.map((leader) => {
@@ -172,7 +172,7 @@ function HomePage() {
                         <p className="leadership-founder-role">Founder &amp; Vision Bearer</p>
                         <h3>{leader.name}</h3>
                         <p className="leadership-founder-details">
-                          Christian Footballers International Network (CFIN), also known as Football Believers Network International.
+                          Christian Footballers INT&apos;L Network is Incorporated, known as FBNI.
                         </p>
                       </div>
                     </>
@@ -194,7 +194,7 @@ function HomePage() {
         <Container>
           <div className="home-gallery-heading">
             <SectionHeading
-              eyebrow="From the FBN media collection"
+              eyebrow="From the FBNI media collection"
               title={<>The game, through<br /><em>our own eyes.</em></>}
             />
             <Link className="simple-link" to="/gallery">Explore the gallery <Icon name="arrow" size={16} /></Link>

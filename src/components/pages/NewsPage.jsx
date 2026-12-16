@@ -14,8 +14,8 @@ function NewsPage() {
   return (
     <>
       <PageIntro
-        eyebrow="Notes from the FBN community"
-        title={<>A place for the<br />latest from FBN.</>}
+        eyebrow="Notes from the FBNI community"
+        title={<>A place for the<br />latest from FBNI.</>}
         copy="Event announcements and updates will be shared here as details are confirmed."
         image={introPhoto?.src}
       />
@@ -24,7 +24,7 @@ function NewsPage() {
           <article className="news-feature">
             <div className="news-feature-image">
               <img src={updatePhoto?.src} alt="Members of the football community gathered at a futsal venue" loading="lazy" />
-              <span>FBN community</span>
+              <span>FBNI community</span>
             </div>
             <div className="news-feature-copy">
               <p className="news-date">Event details <span>·</span> December 2026</p>
@@ -33,7 +33,7 @@ function NewsPage() {
               <Link to="/events" className="simple-link">View event information <Icon name="arrow" size={16} /></Link>
             </div>
           </article>
-          <p className="news-note">More updates will be added as FBN programmes and events are confirmed.</p>
+          <p className="news-note">More updates will be added as FBNI programmes and events are confirmed.</p>
         </Container>
       </section>
       <Callout />

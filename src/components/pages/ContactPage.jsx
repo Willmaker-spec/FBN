@@ -18,7 +18,7 @@ function ContactPage() {
     const name = formData.get('name')
     const email = formData.get('email')
     const message = formData.get('message')
-    const text = `Hello FBN, my name is ${name}. My email is ${email}. ${message}`
+    const text = `Hello FBNI, my name is ${name}. My email is ${email}. ${message}`
     const whatsappUrl = `https://wa.me/2347033049333?text=${encodeURIComponent(text)}`
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
     setMessageReady(true)
@@ -30,13 +30,13 @@ function ContactPage() {
       <PageIntro
         eyebrow="We would love to hear from you"
         title={<>Let&apos;s start<br />a conversation.</>}
-        copy="Ask about FBN, our programme areas or an upcoming event. We will be glad to hear from you."
+        copy="Ask about FBNI, our programme areas or an upcoming event. We will be glad to hear from you."
         image={introPhoto?.src}
       />
       <section className="contact-content">
         <Container className="contact-layout">
           <div className="contact-details">
-            <p className="section-eyebrow">Reach the FBN team</p>
+            <p className="section-eyebrow">Reach the FBNI team</p>
             <h2>Good things begin<br />with a conversation.</h2>
             <p>For event enquiries and general questions, call or message us directly.</p>
             <div className="contact-number-list">
@@ -58,7 +58,7 @@ function ContactPage() {
             <label htmlFor="contact-message">How can we help?</label>
             <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required />
             <button className="button button-green" type="submit">Continue to WhatsApp <Icon name="external" size={15} /></button>
-            {messageReady && <p className="contact-status" role="status">Your message is ready in WhatsApp. Review and send it there to reach FBN.</p>}
+            {messageReady && <p className="contact-status" role="status">Your message is ready in WhatsApp. Review and send it there to reach FBNI.</p>}
             <p className="contact-disclaimer">Your message opens in WhatsApp so you can review it before sending.</p>
           </form>
         </Container>

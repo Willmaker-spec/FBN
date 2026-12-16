@@ -1,4 +1,4 @@
-CFIN PATH-BASED VECTOR ASSETS
+FBNI PATH-BASED VECTOR ASSETS
 
 - cfin_full_logo_path.svg: full logo and motto; all text and emblem are vector paths.
 - cfin_icon_path.svg: standalone cross-and-football emblem as editable vector paths.

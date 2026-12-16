@@ -12,7 +12,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Container className="site-header-inner">
-        <NavLink className="brand-link" to="/" aria-label="FBN home" onClick={() => setMenuOpen(false)}>
+        <NavLink className="brand-link" to="/" aria-label="FBNI home" onClick={() => setMenuOpen(false)}>
           <Brand />
         </NavLink>
         <button

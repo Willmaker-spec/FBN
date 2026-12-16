@@ -5,7 +5,7 @@ import './PagePlaceholder.css'
 export function PagePlaceholder({ title }) {
   return (
     <Container as="section" className="page-placeholder">
-      <PageHeading eyebrow="Football Believers Network International">
+      <PageHeading eyebrow="FBNI">
         {title}
       </PageHeading>
       <p>Page structure is ready. We can add its content one section at a time.</p>

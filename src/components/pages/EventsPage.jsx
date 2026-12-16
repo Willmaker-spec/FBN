@@ -9,14 +9,14 @@ import './EventsPage.css'
 const introPhoto = findPhoto('fbn-community-photo-006.webp')
 
 function EventsPage() {
-  const whatsappText = encodeURIComponent('Hello FBN, I would like to know about upcoming events.')
+  const whatsappText = encodeURIComponent('Hello FBNI, I would like to know about upcoming events.')
 
   return (
     <>
       <PageIntro
-        eyebrow="Gather with FBN"
+        eyebrow="Gather with FBNI"
         title={<>A gathering for<br />footballers.</>}
-        copy="Review the confirmed information for FBN's one-day footballers crusade in Owerri. Contact us for news about future events."
+        copy="Review the confirmed information for FBNI's one-day footballers crusade in Owerri. Contact us for news about future events."
         image={introPhoto?.src}
       />
       <section className="events-content">

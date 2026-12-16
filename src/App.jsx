@@ -15,7 +15,7 @@ const ContactPage = lazy(() => import('./components/pages/ContactPage.jsx'))
 
 function App() {
   return (
-    <Suspense fallback={<div className="route-loading" role="status">Loading FBN…</div>}>
+    <Suspense fallback={<div className="route-loading" role="status">Loading FBNI…</div>}>
       <Routes>
         <Route element={<SiteLayout />}>
           <Route index element={<HomePage />} />

@@ -7,8 +7,7 @@ export function Brand() {
         <img src="/cfin_path_based_vector_assets/cfin_icon_path.svg" alt="" />
       </span>
       <span className="brand-copy">
-        <strong>FBN</strong>
-        <small>Football Believers Network</small>
+        <strong>FBNI</strong>
       </span>
     </span>
   )

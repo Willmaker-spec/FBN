@@ -15,14 +15,14 @@ function ProgrammesPage() {
       <PageIntro
         eyebrow="What brings us together"
         title={<>Faith, football<br />and the people between.</>}
-        copy="Our programme areas reflect FBN's belief that the beautiful game can be a place of connection, growth and purpose."
+        copy="Our programme areas reflect FBNI's belief that the beautiful game can be a place of connection, growth and purpose."
         image={introPhoto?.src}
       />
       <section className="programmes-page-content">
         <Container>
           <div className="programme-page-intro">
             <p className="section-eyebrow">Our focus</p>
-            <p>FBN activities bring Christian faith into the football community. Reach out to learn more about current activities and upcoming dates.</p>
+            <p>FBNI activities bring Christian faith into the football community. Reach out to learn more about current activities and upcoming dates.</p>
           </div>
           <div className="programmes-grid">
             {programmes.map((programme) => (
@@ -35,7 +35,7 @@ function ProgrammesPage() {
           </div>
           <div className="programme-followup">
             <span>Want to know what is happening next?</span>
-            <Link to="/contact">Talk to the FBN team <span aria-hidden="true">→</span></Link>
+            <Link to="/contact">Talk to the FBNI team <span aria-hidden="true">→</span></Link>
           </div>
         </Container>
       </section>

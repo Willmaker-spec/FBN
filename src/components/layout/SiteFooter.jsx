@@ -39,7 +39,7 @@ export function SiteFooter() {
       <Container>
         <div className="site-footer-main">
           <div className="footer-about">
-            <Link className="footer-brand" to="/" aria-label="FBN home">
+            <Link className="footer-brand" to="/" aria-label="FBNI home">
               <Brand />
             </Link>
             <p className="footer-motto">Bringing God&apos;s Spiritual Orderliness in the Beautiful Game.</p>
@@ -96,7 +96,7 @@ export function SiteFooter() {
           </section>
         </div>
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Football Believers Network International</p>
+          <p>© {new Date().getFullYear()} Christian Footballers INT&apos;L Network is Incorporated</p>
         </div>
       </Container>
     </footer>

@@ -12,9 +12,9 @@ function AboutPage() {
   return (
     <>
       <PageIntro
-        eyebrow="The heart behind FBN"
+        eyebrow="The heart behind FBNI"
         title={<>Faith belongs in<br />the beautiful game.</>}
-        copy="Football Believers Network International brings Christian faith and football together in one shared community."
+        copy="At Christian Footballers INT'L Network is Incorporated (FBNI), Christian faith and football come together in one shared community."
         image={introPhoto?.src}
       />
       <section className="about-story">
@@ -22,7 +22,7 @@ function AboutPage() {
           <div className="about-story-copy">
             <p className="section-eyebrow">Our belief</p>
             <SectionHeading title="Good football is about more than the final score." />
-            <p>It is also about the people who play, the values they carry and the choices they make when no one is watching. FBN creates room for faith to be part of the football conversation.</p>
+            <p>It is also about the people who play, the values they carry and the choices they make when no one is watching. FBNI creates room for faith to be part of the football conversation.</p>
             <p>Our motto says it plainly: <strong>Bringing God&apos;s Spiritual Orderliness in the Beautiful Game.</strong></p>
           </div>
           <figure className="about-story-image">
