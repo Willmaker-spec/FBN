@@ -32,14 +32,23 @@
   letter-spacing: .04em;
 }
 
-.footer-nav {
+.footer-section {
   min-width: 0;
+}
+
+.footer-mobile-toggle {
+  display: none;
 }
 
 .footer-nav-links {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px 18px;
+}
+
+.footer-nav-links[hidden],
+.footer-contact-content[hidden] {
+  display: none;
 }
 
 .footer-nav-links a,
@@ -65,7 +74,7 @@
   line-height: 1.6;
 }
 
-.footer-contact {
+.footer-contact-content {
   display: flex;
   align-items: flex-start;
   flex-direction: column;
@@ -117,24 +126,78 @@
 
   .site-footer-main {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 18px;
     padding-bottom: 30px;
   }
 
   .footer-about {
     grid-column: auto;
+    padding-bottom: 8px;
   }
 
   .footer-motto {
     margin-top: 14px;
   }
 
+  .footer-section {
+    padding-top: 3px;
+    border-top: 1px solid rgb(255 255 255 / 15%);
+  }
+
+  .footer-section-heading {
+    margin: 0;
+  }
+
   .footer-title {
-    margin-bottom: 12px;
+    display: none;
+  }
+
+  .footer-mobile-toggle {
+    width: 100%;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+    border: 0;
+    color: #fff;
+    background: transparent;
+    font: inherit;
+    font-size: .94rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .footer-mobile-toggle:hover {
+    color: var(--color-gold);
+  }
+
+  .footer-disclosure-icon {
+    width: 9px;
+    height: 9px;
+    margin-right: 4px;
+    border: solid var(--color-gold);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    transition: transform 160ms ease;
+  }
+
+  .footer-mobile-toggle[aria-expanded='true'] .footer-disclosure-icon {
+    transform: rotate(225deg);
+  }
+
+  .footer-nav-links,
+  .footer-contact-content {
+    padding: 0 0 12px;
   }
 
   .footer-nav-links {
     gap: 4px 16px;
+  }
+
+  .footer-nav-links a {
+    min-height: 44px;
   }
 
   .footer-contact a {
@@ -152,7 +215,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .footer-nav-links a,
-  .footer-contact a {
+  .footer-contact a,
+  .footer-disclosure-icon {
     transition: none;
   }
 }
