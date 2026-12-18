@@ -12,7 +12,7 @@ import { programmes } from '../../data/programmes.js'
 import { findPhoto, photos } from '../../data/media.js'
 import './HomePage.css'
 
-const heroPhoto = findPhoto('fbn-community-photo-013.webp')
+const heroPhoto = findPhoto('fbn-community-photo-088.webp')
 const communityPhoto = findPhoto('fbn-community-photo-032.webp')
 const programmePhotos = {
   'fbn-community-photo-002.webp': findPhoto('fbn-community-photo-002.webp'),
@@ -39,7 +39,7 @@ function HomePage() {
     <>
       <section className="home-hero">
         <div className="home-hero-image">
-          <img src={heroPhoto?.src} alt="A coach leads young footballers through a training session on the pitch" fetchPriority="high" />
+          <img src={heroPhoto?.src} alt="Football officials and players gathered together on the pitch" fetchPriority="high" />
         </div>
         <div className="home-hero-shade" />
         <Container className="home-hero-content">

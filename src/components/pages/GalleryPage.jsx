@@ -6,7 +6,7 @@ import { PageIntro } from '../ui/PageIntro.jsx'
 import { findPhoto, photos, videos } from '../../data/media.js'
 import './GalleryPage.css'
 
-const introPhoto = findPhoto('fbn-community-photo-003.webp')
+const introPhoto = findPhoto('fbn-community-photo-041.webp')
 
 function VideoCard({ item }) {
   const [isPlaying, setIsPlaying] = useState(false)

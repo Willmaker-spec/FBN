@@ -5,7 +5,7 @@ import { PageIntro } from '../ui/PageIntro.jsx'
 import { findPhoto } from '../../data/media.js'
 import './SuperstarCampPage.css'
 
-const campPhoto = findPhoto('fbn-community-photo-012.webp')
+const campPhoto = findPhoto('fbn-community-photo-013.webp')
 const introPhoto = findPhoto('fbn-community-photo-032.webp')
 
 function SuperstarCampPage() {
@@ -19,7 +19,7 @@ function SuperstarCampPage() {
       />
       <section className="camp-feature">
         <div className="camp-image">
-          <img src={campPhoto?.src} alt="Football officials gathered at an international futsal event" />
+          <img src={campPhoto?.src} alt="A coach leads young footballers through a training session on the pitch" />
         </div>
         <Container className="camp-copy-wrap">
           <div className="camp-copy">

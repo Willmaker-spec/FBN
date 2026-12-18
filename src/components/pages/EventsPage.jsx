@@ -6,7 +6,7 @@ import { featuredEvent } from '../../data/events.js'
 import { findPhoto } from '../../data/media.js'
 import './EventsPage.css'
 
-const introPhoto = findPhoto('fbn-community-photo-006.webp')
+const introPhoto = findPhoto('fbn-community-photo-100.webp')
 
 function EventsPage() {
   const whatsappText = encodeURIComponent('Hello FBNI, I would like to know about upcoming events.')
