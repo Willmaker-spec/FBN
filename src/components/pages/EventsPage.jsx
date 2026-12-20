@@ -2,7 +2,7 @@ import { Callout } from '../ui/Callout.jsx'
 import { Container } from '../ui/Container.jsx'
 import { Icon } from '../ui/Icon.jsx'
 import { PageIntro } from '../ui/PageIntro.jsx'
-import { featuredEvent } from '../../data/events.js'
+import { featuredEvent, isFeaturedEventPast } from '../../data/events.js'
 import { findPhoto } from '../../data/media.js'
 import './EventsPage.css'
 
@@ -10,6 +10,7 @@ const introPhoto = findPhoto('fbn-community-photo-100.webp')
 
 function EventsPage() {
   const whatsappText = encodeURIComponent('Hello FBNI, I would like to know about upcoming events.')
+  const isPast = isFeaturedEventPast()
 
   return (
     <>
@@ -22,7 +23,7 @@ function EventsPage() {
       <section className="events-content">
         <Container className="event-detail-layout">
           <div className="event-detail-copy">
-            <span className="event-status"><span /> Event details</span>
+            <span className="event-status"><span /> {isPast ? 'Past gathering' : 'Upcoming gathering'}</span>
             <h2>{featuredEvent.title}</h2>
             <p className="event-theme"><strong>Theme</strong>{featuredEvent.theme}</p>
             <dl className="event-facts">

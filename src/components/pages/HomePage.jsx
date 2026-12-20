@@ -1,6 +1,9 @@
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import founderVideo from '../../assets/portraits/fbn-founder-portrait.webm'
-import founderVideoPoster from '../../assets/posters/fbn-founder-video-poster.webp'
+import coachDeniranImage from '../../assets/Coach Deniran Ortega.jpeg'
+import ukahImage from '../../assets/PST. Ukah Ndubuisi Odigomma.jpg'
+import amakaImage from '../../assets/Amaka Odigomma.jpeg'
+import uchennaImage from '../../assets/PST. Uchenna Chukwu.jpeg'
 import { EventSummary } from '../events/EventSummary.jsx'
 import { Callout } from '../ui/Callout.jsx'
 import { Container } from '../ui/Container.jsx'
@@ -21,20 +24,84 @@ const programmePhotos = {
 }
 const eventPhoto = findPhoto('fbn-community-photo-006.webp')
 
-const firstYearTargets = [
-  { value: '100+', label: 'Footballers to connect with' },
-  { value: '5+', label: 'Community outreach events' },
-  { value: '50+', label: 'Superstar Camp participants' },
-  { value: '3+', label: 'Communities to reach' },
+const impactMetrics = [
+  { value: 170, suffix: '+', label: 'Footballers Connected', description: 'Players connected through FBNI.', icon: 'users' },
+  { value: 10, suffix: '+', label: 'Community Outreach Events', description: 'Community outreach events delivered.', icon: 'calendar' },
+  { value: 200, suffix: '+', label: 'Superstar Camp Participants', description: 'Participants in FBNI’s Superstar Camp.', icon: 'ball' },
+  { value: 8, suffix: '+', label: 'Communities Reached', description: 'Communities reached through FBNI activities.', icon: 'pin' },
 ]
 
+function ImpactCount({ value, suffix, label, animate }) {
+  const [count, setCount] = useState(0)
+
+  useEffect(() => {
+    if (!animate) return undefined
+
+    const duration = 1200
+    let startTime
+    let frameId
+
+    const updateCount = (timestamp) => {
+      if (startTime === undefined) startTime = timestamp
+      const progress = Math.min((timestamp - startTime) / duration, 1)
+      const easedProgress = 1 - ((1 - progress) ** 3)
+
+      setCount(Math.floor(value * easedProgress))
+
+      if (progress < 1) frameId = requestAnimationFrame(updateCount)
+    }
+
+    frameId = requestAnimationFrame(updateCount)
+
+    return () => cancelAnimationFrame(frameId)
+  }, [animate, value])
+
+  return (
+    <strong className="impact-card-value" aria-label={`${value}${suffix} ${label.toLowerCase()}`}>
+      {animate ? count : value}{suffix}
+    </strong>
+  )
+}
+
 const leadershipRoles = [
-  { role: 'Founder', name: 'Pst. Ukah Ndubuisi Odigomma' },
-  { role: 'Coordinators' },
-  { role: 'Ministry leaders' },
+  { name: 'PST. UKAH NDUBUISI ODIGOMMA', role: 'Founder & Vision Bearer', image: ukahImage },
+  { name: 'COACH DENIRAN ORTEGA', role: 'FBNI Leadership', image: coachDeniranImage },
+  { name: 'AMAKA ODIGOMMA', role: 'FBNI Leadership', image: amakaImage },
+  { name: 'PST. UCHENNA CHURCH', role: 'FBNI Leadership', image: uchennaImage },
 ]
 
 function HomePage() {
+  const impactSectionRef = useRef(null)
+  const [countUpStarted, setCountUpStarted] = useState(false)
+
+  useEffect(() => {
+    const section = impactSectionRef.current
+
+    if (!section) return undefined
+
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)')
+
+    if (motionPreference.matches || !('IntersectionObserver' in window)) {
+      return undefined
+    }
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        section.classList.add('impact-section--visible')
+        if (!motionPreference.matches) setCountUpStarted(true)
+        observer.unobserve(entry.target)
+      }
+    }, { threshold: 0.18 })
+
+    section.classList.add('impact-section--animate')
+    observer.observe(section)
+
+    return () => {
+      observer.disconnect()
+      section.classList.remove('impact-section--animate', 'impact-section--visible')
+    }
+  }, [])
+
   return (
     <>
       <section className="home-hero">
@@ -72,18 +139,33 @@ function HomePage() {
         </Container>
       </section>
 
-      <section className="impact-section">
-        <Container>
+      <section className="impact-section" ref={impactSectionRef}>
+        <Container className="impact-container">
           <div className="impact-heading">
-            <p className="section-eyebrow">Our first-year goals</p>
-            <h2>Small steps.<br /><em>Lasting impact.</em></h2>
-            <p>These are targets for the year ahead, not claims about work already completed.</p>
+            <div className="impact-heading-copy">
+              <p className="section-eyebrow">Our progress, reported with integrity</p>
+              <h2>Our Impact &amp; Achievements</h2>
+            </div>
+            <div className="impact-heading-aside">
+              <p>Through faith, football, and community, we are creating meaningful connections, inspiring lives, and making a lasting impact.</p>
+              <span className="impact-achievement-note"><span aria-hidden="true" /> Verified achievements to date</span>
+            </div>
           </div>
           <div className="impact-grid">
-            {firstYearTargets.map((target) => (
-              <article className="impact-item" key={target.label}>
-                <strong>{target.value}</strong>
-                <span>{target.label}</span>
+            {impactMetrics.map((metric) => (
+              <article className="impact-card" key={metric.label}>
+                <div className="impact-card-topline">
+                  <Icon name={metric.icon} size={22} />
+                </div>
+                <h3 className="impact-card-title">{metric.label}</h3>
+                <ImpactCount
+                  value={metric.value}
+                  suffix={metric.suffix}
+                  label={metric.label}
+                  animate={countUpStarted}
+                />
+                <p className="impact-card-description">{metric.description}</p>
+                <span className="impact-card-rule" aria-hidden="true" />
               </article>
             ))}
           </div>
@@ -143,49 +225,24 @@ function HomePage() {
         <Container>
           <div className="leadership-heading">
             <p className="section-eyebrow">The people behind FBNI</p>
-            <h2>Our <em>leadership.</em></h2>
-            <p>Meet FBNI&apos;s founder and vision bearer. Coordinator and ministry leader profiles will be added as details are confirmed.</p>
+            <h2>Our <em>Leadership</em></h2>
+            <p>Meet the dedicated leaders guiding our mission to transform lives through faith, football, and community.</p>
           </div>
           <div className="leadership-grid">
-            {leadershipRoles.map((leader) => {
-              const isFounder = leader.role === 'Founder'
-
-              return (
-                <article
-                  className={`leadership-card${isFounder ? ' leadership-card-founder' : ''}`}
-                  key={leader.role}
-                >
-                  {isFounder ? (
-                    <>
-                      <video
-                        className="leadership-portrait-video"
-                        src={founderVideo}
-                        poster={founderVideoPoster}
-                        autoPlay
-                        loop
-                        muted
-                        playsInline
-                        preload="metadata"
-                        aria-hidden="true"
-                      />
-                      <div className="leadership-founder-profile">
-                        <p className="leadership-founder-role">Founder &amp; Vision Bearer</p>
-                        <h3>{leader.name}</h3>
-                        <p className="leadership-founder-details">
-                          Christian Footballers INT&apos;L Network is Incorporated, known as FBNI.
-                        </p>
-                      </div>
-                    </>
-                  ) : (
-                    <>
-                      <span className="leadership-mark" aria-hidden="true">{leader.role.charAt(0)}</span>
-                      <h3>{leader.role}</h3>
-                      <p>Profile details coming soon.</p>
-                    </>
-                  )}
-                </article>
-              )
-            })}
+            {leadershipRoles.map((leader) => (
+              <article className="leadership-card" key={leader.name}>
+                <img
+                  className={`leadership-portrait${leader.name === 'AMAKA ODIGOMMA' ? ' leadership-portrait-amaka' : ''}`}
+                  src={leader.image}
+                  alt={leader.name}
+                  loading="lazy"
+                />
+                <div className="leadership-profile">
+                  <p className="leadership-role">{leader.role}</p>
+                  <h3>{leader.name}</h3>
+                </div>
+              </article>
+            ))}
           </div>
         </Container>
       </section>

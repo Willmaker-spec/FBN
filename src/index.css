@@ -32,6 +32,7 @@ body {
   margin: 0;
   font-size: 1rem;
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 button,
@@ -64,4 +65,28 @@ img {
 ::selection {
   color: var(--color-paper);
   background: var(--color-green);
+}
+
+:focus-visible {
+  outline: 3px solid #c59d52;
+  outline-offset: 3px;
+}
+
+section[id],
+[id] {
+  scroll-margin-top: 96px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
 }

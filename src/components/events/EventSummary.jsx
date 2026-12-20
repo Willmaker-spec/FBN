@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom'
-import { featuredEvent } from '../../data/events.js'
+import { featuredEvent, isFeaturedEventPast } from '../../data/events.js'
 import { Icon } from '../ui/Icon.jsx'
 import './EventSummary.css'
 
 export function EventSummary() {
+  const isPast = isFeaturedEventPast()
+
   return (
     <article className="event-summary">
       <div className="event-date">
@@ -12,7 +14,7 @@ export function EventSummary() {
         <span>2026</span>
       </div>
       <div className="event-summary-copy">
-        <p className="event-summary-kicker">Featured gathering</p>
+        <p className="event-summary-kicker">{isPast ? 'Past gathering' : 'Upcoming gathering'}</p>
         <h3>{featuredEvent.title}</h3>
         <p>{featuredEvent.venue} <span>·</span> {featuredEvent.time}</p>
       </div>

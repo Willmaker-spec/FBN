@@ -12,6 +12,7 @@ const EventsPage = lazy(() => import('./components/pages/EventsPage.jsx'))
 const GalleryPage = lazy(() => import('./components/pages/GalleryPage.jsx'))
 const NewsPage = lazy(() => import('./components/pages/NewsPage.jsx'))
 const ContactPage = lazy(() => import('./components/pages/ContactPage.jsx'))
+const DisclaimerPage = lazy(() => import('./components/pages/DisclaimerPage.jsx'))
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
           <Route path="gallery" element={<GalleryPage />} />
           <Route path="news" element={<NewsPage />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="disclaimer" element={<DisclaimerPage />} />
           <Route path="*" element={<PagePlaceholder title="Page not found" />} />
         </Route>
       </Routes>

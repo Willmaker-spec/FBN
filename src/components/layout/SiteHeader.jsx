@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { navigation } from '../../data/navigation.js'
 import { Container } from '../ui/Container.jsx'
@@ -8,6 +8,17 @@ import './SiteHeader.css'
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false)
+
+  useEffect(() => {
+    function handleKeyDown(event) {
+      if (event.key === 'Escape') {
+        setMenuOpen(false)
+      }
+    }
+
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [])
 
   return (
     <header className="site-header">

@@ -97,6 +97,7 @@ export function SiteFooter() {
         </div>
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Christian Footballers INT&apos;L Network is Incorporated</p>
+          <Link className="footer-legal-link" to="/disclaimer">Website disclaimer</Link>
         </div>
       </Container>
     </footer>
