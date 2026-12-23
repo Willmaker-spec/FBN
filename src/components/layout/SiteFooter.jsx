@@ -43,6 +43,26 @@ export function SiteFooter() {
               <Brand />
             </Link>
             <p className="footer-motto">Bringing God&apos;s Spiritual Orderliness in the Beautiful Game.</p>
+            <nav className="footer-social-links" aria-label="Social media">
+              <a
+                href="https://www.facebook.com/share/g/1EVtdLodcS/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="FBNI on Facebook"
+                title="Facebook"
+              >
+                <Icon name="facebook" size={18} />
+              </a>
+              <a
+                href="https://youtube.com/@ukahndubuisi3482?si=lGUkINp4a9PlecBJ"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="FBNI on YouTube"
+                title="YouTube"
+              >
+                <Icon name="youtube" size={18} />
+              </a>
+            </nav>
           </div>
           <section className="footer-section">
             <div className="footer-section-heading">

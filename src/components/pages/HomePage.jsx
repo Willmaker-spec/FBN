@@ -4,6 +4,7 @@ import coachDeniranImage from '../../assets/Coach Deniran Ortega.jpeg'
 import ukahImage from '../../assets/PST. Ukah Ndubuisi Odigomma.jpg'
 import amakaImage from '../../assets/Amaka Odigomma.jpeg'
 import uchennaImage from '../../assets/PST. Uchenna Chukwu.jpeg'
+import coachValentineImage from '../../assets/Coach Valentine OKOLI Chika.jpeg'
 import { EventSummary } from '../events/EventSummary.jsx'
 import { Callout } from '../ui/Callout.jsx'
 import { Container } from '../ui/Container.jsx'
@@ -68,6 +69,7 @@ const leadershipRoles = [
   { name: 'COACH DENIRAN ORTEGA', role: 'FBNI Leadership', image: coachDeniranImage },
   { name: 'AMAKA ODIGOMMA', role: 'FBNI Leadership', image: amakaImage },
   { name: 'PST. UCHENNA CHURCH', role: 'FBNI Leadership', image: uchennaImage },
+  { name: 'COACH VALENTINE OKOLI CHIKA', role: 'FBNI Leadership', image: coachValentineImage },
 ]
 
 function HomePage() {
