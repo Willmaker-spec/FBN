@@ -2,7 +2,7 @@ export const navigation = [
   { label: 'Home', path: '/' },
   { label: 'About Us', path: '/about' },
   { label: 'Programmes', path: '/programmes' },
-  { label: 'Superstar Camp', path: '/superstar-camp' },
+  { label: 'Super Star Camp', path: '/superstar-camp' },
   { label: 'Events', path: '/events' },
   { label: 'Gallery', path: '/gallery' },
   { label: 'News & Updates', path: '/news' },

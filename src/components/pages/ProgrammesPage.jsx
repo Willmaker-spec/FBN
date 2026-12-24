@@ -14,8 +14,8 @@ function ProgrammesPage() {
     <>
       <PageIntro
         eyebrow="What brings us together"
-        title={<>Faith, football<br />and the people between.</>}
-        copy="Our programme areas reflect FBNI's belief that the beautiful game can be a place of connection, growth and purpose."
+        title={<>Faith, football<br />and a shared purpose.</>}
+        copy="FBNI programme areas create meaningful spaces for footballers, families and communities to grow in faith, character and connection."
         image={introPhoto?.src}
       />
       <section className="programmes-page-content">

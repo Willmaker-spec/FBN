@@ -90,7 +90,7 @@ export function SiteFooter() {
           </section>
           <section className="footer-section footer-contact">
             <div className="footer-section-heading">
-              <h2 className="footer-title">Get in touch</h2>
+              <h2 className="footer-title">Start a conversation</h2>
               <button
                 className="footer-mobile-toggle"
                 type="button"
@@ -98,7 +98,7 @@ export function SiteFooter() {
                 aria-controls="footer-contact-details"
                 onClick={() => toggleSection('contact')}
               >
-                Get in touch <span className="footer-disclosure-icon" aria-hidden="true" />
+                Start a conversation <span className="footer-disclosure-icon" aria-hidden="true" />
               </button>
             </div>
             <div

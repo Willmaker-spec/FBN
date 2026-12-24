@@ -14,7 +14,7 @@ function AboutPage() {
       <PageIntro
         eyebrow="The heart behind FBNI"
         title={<>Faith belongs in<br />the beautiful game.</>}
-        copy="At Christian Footballers INT'L Network is Incorporated (FBNI), Christian faith and football come together in one shared community."
+        copy="Christian Footballers International Network, Incorporated (FBNI) brings Christian faith, football and community together around purpose, character and soul-winning."
         image={introPhoto?.src}
       />
       <section className="about-story">

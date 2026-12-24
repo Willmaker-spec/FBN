@@ -30,7 +30,7 @@ function ContactPage() {
       <PageIntro
         eyebrow="We would love to hear from you"
         title={<>Let&apos;s start<br />a conversation.</>}
-        copy="Ask about FBNI, our programme areas or an upcoming event. We will be glad to hear from you."
+        copy="Enquire about FBNI programmes, the Super Star Camp or upcoming gatherings. Our team would be glad to hear from you."
         image={introPhoto?.src}
       />
       <section className="contact-content">

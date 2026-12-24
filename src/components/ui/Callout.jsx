@@ -12,7 +12,7 @@ export function Callout() {
           <h2>There&apos;s a place for you in the FBNI community.</h2>
         </div>
         <Link className="callout-link" to="/contact">
-          Get in touch <Icon name="arrow" />
+          Start a conversation <Icon name="arrow" />
         </Link>
       </Container>
     </section>

@@ -15,8 +15,8 @@ function NewsPage() {
     <>
       <PageIntro
         eyebrow="Notes from the FBNI community"
-        title={<>A place for the<br />latest from FBNI.</>}
-        copy="Event announcements and updates will be shared here as details are confirmed."
+        title={<>Updates from<br />the FBNI community.</>}
+        copy="Discover programme news, event announcements and confirmed updates from FBNI."
         image={introPhoto?.src}
       />
       <section className="news-content">

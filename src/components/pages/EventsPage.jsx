@@ -17,7 +17,7 @@ function EventsPage() {
       <PageIntro
         eyebrow="Gather with FBNI"
         title={<>A gathering for<br />footballers.</>}
-        copy="Review the confirmed information for FBNI's one-day footballers crusade in Owerri. Contact us for news about future events."
+        copy="Explore confirmed details for FBNI gatherings and make enquiry about future crusades, meetings and football community events."
         image={introPhoto?.src}
       />
       <section className="events-content">
@@ -32,7 +32,7 @@ function EventsPage() {
               <div><dt><Icon name="phone" size={17} /> Enquiries</dt><dd>{featuredEvent.phoneNumbers.map((phone) => <a href={`tel:${phone.replace(/[^\d+]/g, '')}`} key={phone}>{phone}</a>)}</dd></div>
             </dl>
             <a className="button button-green" href={`https://wa.me/2347033049333?text=${whatsappText}`} target="_blank" rel="noreferrer">
-              Ask about future events <Icon name="external" size={15} />
+              Enquire about future events <Icon name="external" size={15} />
             </a>
           </div>
           <div className="event-side-card">

@@ -94,8 +94,8 @@ function GalleryPage() {
     <>
       <PageIntro
         eyebrow="The FBNI media collection"
-        title={<>The game, through<br />our own eyes.</>}
-        copy="Explore photographs and video moments from football and the FBNI community."
+        title={<>Faith and football,<br />captured in moments.</>}
+        copy="Explore photos and videos celebrating FBNI gatherings, football community activities and life together."
         image={introPhoto?.src}
       />
       <section className="gallery-section">

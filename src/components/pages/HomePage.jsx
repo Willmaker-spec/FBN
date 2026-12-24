@@ -28,7 +28,7 @@ const eventPhoto = findPhoto('fbn-community-photo-006.webp')
 const impactMetrics = [
   { value: 170, suffix: '+', label: 'Footballers Connected', description: 'Players connected through FBNI.', icon: 'users' },
   { value: 10, suffix: '+', label: 'Community Outreach Events', description: 'Community outreach events delivered.', icon: 'calendar' },
-  { value: 200, suffix: '+', label: 'Superstar Camp Participants', description: 'Participants in FBNI’s Superstar Camp.', icon: 'ball' },
+  { value: 200, suffix: '+', label: 'Super Star Camp Participants', description: 'Participants in FBNI’s Super Star Camp.', icon: 'ball' },
   { value: 8, suffix: '+', label: 'Communities Reached', description: 'Communities reached through FBNI activities.', icon: 'pin' },
 ]
 
@@ -118,7 +118,7 @@ function HomePage() {
             Football is our platform. Faith is our foundation. We bring the two together to encourage a life of purpose, on and off the pitch.
           </p>
           <div className="hero-actions">
-            <Button to="/contact" variant="gold">Join Our Community</Button>
+            <Button to="/contact" variant="gold">Connect with FBNI</Button>
             <Link to="/programmes" className="hero-text-link">Explore our programmes <Icon name="arrow" size={16} /></Link>
           </div>
           <p className="hero-motto">Bringing God&apos;s Spiritual Orderliness in the Beautiful Game.</p>
@@ -218,7 +218,7 @@ function HomePage() {
             <p className="section-eyebrow">A gathering for footballers</p>
             <h2>Faith is better<br /><em>when shared.</em></h2>
             <p>Explore details from FBNI&apos;s one-day crusade for footballers in Owerri, and contact us to hear about future gatherings.</p>
-            <Button to="/contact" variant="outline-light">Ask about future events</Button>
+            <Button to="/contact" variant="outline-light">Enquire about future events</Button>
           </div>
           <EventSummary />
         </Container>

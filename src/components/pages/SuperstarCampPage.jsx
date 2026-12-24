@@ -1,32 +1,46 @@
-import { Link } from 'react-router-dom'
-import { Callout } from '../ui/Callout.jsx'
-import { Container } from '../ui/Container.jsx'
-import { PageIntro } from '../ui/PageIntro.jsx'
-import { findPhoto } from '../../data/media.js'
-import './SuperstarCampPage.css'
+import { Link } from "react-router-dom";
+import { Callout } from "../ui/Callout.jsx";
+import { Container } from "../ui/Container.jsx";
+import { PageIntro } from "../ui/PageIntro.jsx";
+import { findPhoto } from "../../data/media.js";
+import "./SuperstarCampPage.css";
 
-const campPhoto = findPhoto('fbn-community-photo-013.webp')
-const introPhoto = findPhoto('fbn-community-photo-032.webp')
+const campPhoto = findPhoto("fbn-community-photo-013.webp");
+const introPhoto = findPhoto("fbn-community-photo-032.webp");
 
 function SuperstarCampPage() {
   return (
     <>
       <PageIntro
         eyebrow="An FBNI programme"
-        title={<>The game is just<br />the beginning.</>}
-        copy="Superstar Camp is an FBNI initiative centred on young people and football. Get in touch for details about upcoming activities."
+        title="THE SUPER STAR CAMP"
+        copy="This is a divine vision God gave to the vision bearer to train footballers to become football evangelists."
         image={introPhoto?.src}
       />
       <section className="camp-feature">
         <div className="camp-image">
-          <img src={campPhoto?.src} alt="A coach leads young footballers through a training session on the pitch" />
+          <img
+            src={campPhoto?.src}
+            alt="A coach leads young footballers through a training session on the pitch"
+          />
         </div>
         <Container className="camp-copy-wrap">
           <div className="camp-copy">
-            <p className="section-eyebrow">Superstar Camp</p>
-            <h2>Room to play.<br /><em>Room to grow.</em></h2>
-            <p>Superstar Camp brings young people and football together. Dates, venue and registration information will be shared when confirmed by FBNI.</p>
-            <Link className="camp-contact-link" to="/contact">Ask about Superstar Camp <span aria-hidden="true">→</span></Link>
+            <p className="section-eyebrow">THE SUPER STAR CAMP</p>
+            <h2>
+              Footballers for
+              <br />
+              <em>soul winning.</em>
+            </h2>
+            <p>
+              This camp will become a place where footballers are trained in the
+              word at the end of their current season, before they return back
+              to their various clubs. They are in the camp with their families
+              to learn and understand the heart of God towards soul winning.
+            </p>
+            <Link className="camp-contact-link" to="/contact">
+              Register your interest <span aria-hidden="true">→</span>
+            </Link>
           </div>
         </Container>
       </section>
@@ -34,16 +48,20 @@ function SuperstarCampPage() {
         <Container>
           <p className="section-eyebrow">At the heart of camp</p>
           <div className="camp-value-list">
-            {['The game', 'Faith & fellowship', 'Positive values'].map((item, index) => (
-              <div key={item}><span>0{index + 1}</span><strong>{item}</strong></div>
-            ))}
+            {["Football evangelism", "Faith & family", "Soul winning"].map(
+              (item, index) => (
+                <div key={item}>
+                  <span>0{index + 1}</span>
+                  <strong>{item}</strong>
+                </div>
+              ),
+            )}
           </div>
-          <p className="camp-note">Camp details are not yet published. Please contact FBNI for the latest information.</p>
         </Container>
       </section>
       <Callout />
     </>
-  )
+  );
 }
 
-export default SuperstarCampPage
+export default SuperstarCampPage;
